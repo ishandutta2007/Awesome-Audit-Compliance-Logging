@@ -138,18 +138,12 @@ A curated list of the best open-source audit & compliance logging software, tamp
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Intuit Audit Trail (QuickBooks Online)](https://intuit.com) - Built-in financial compliance and internal control ledger inside QuickBooks that chronologically logs every user login, transaction creation, edit, and deletion.
-
-* [Vanta](https://vanta.com) - Automated security and compliance trust management platform streamlining SOC 2, ISO 27001, HIPAA, GDPR, and PCI-DSS audit readiness with continuous evidence collection.
-
-* [Drata](https://drata.com) - Continuous security and compliance automation platform offering real-time control monitoring, automated audit evidence collection, and auditor collaboration portals.
-
-* [Secureframe](https://secureframe.com) - End-to-end security, privacy, and AI compliance automation platform simplifying SOC 2, ISO 27001, FedRAMP, and NIST audits.
-
-* [AuditBoard](https://auditboard.com) - Cloud-based connected risk platform unifying internal audit management, SOX compliance, IT risk, and ESG reporting workflows.
-
-* [Sumo Logic](https://sumologic.com) - Cloud-native log management, Cloud SIEM, and continuous intelligence platform offering PCI-DSS/HIPAA compliance reporting and tamper-proof audit log archiving.
-
-* [Splunk Cloud & Splunk Enterprise Security](https://splunk.com) - Enterprise SIEM and security analytics platform widely used for high-volume compliance log retention, forensic audit trails, and regulatory reporting.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| [Intuit Audit Trail (QuickBooks Online)](https://intuit.com) | Built-in financial compliance and internal control ledger inside QuickBooks that chronologically logs every user login, transaction creation, edit, and deletion. | $38/mo (Simple Start; Essentials $85/mo, Plus $140/mo, Advanced $340/mo) | QuickBooks Free ($0/mo: 1 user, 2 invoices/mo, 1 bank connection) or 30-day free trial of paid tiers | ~$21.45B annual revenue (Intuit) |
+| [Splunk Cloud & Splunk Enterprise Security](https://splunk.com) | Enterprise SIEM and security analytics platform widely used for high-volume compliance log retention, forensic audit trails, and regulatory reporting. | Ingest-based or SVC workload pricing (custom enterprise quote; typically starts ~$150/mo for 1 GB/day) | 14-day free trial (Splunk Cloud, up to 5 GB/day); 60-day trial (Splunk Enterprise); Splunk Free (500 MB/day, restricted features) | $28B acquisition by Cisco (~$4.3B ARR) |
+| [Vanta](https://vanta.com) | Automated security and compliance trust management platform streamlining SOC 2, ISO 27001, HIPAA, GDPR, and PCI-DSS audit readiness with continuous evidence collection. | Starts ~$7,500–$12,000/yr (Essentials, <50 employees, 1 framework) | No self-serve free tier or trial (sales-guided demo only) | $4.15B–$4.2B valuation ($300M+ ARR) |
+| [AuditBoard](https://auditboard.com) | Cloud-based connected risk platform unifying internal audit management, SOX compliance, IT risk, and ESG reporting workflows. | Starts ~$20,000–$30,000/yr (mid-market/enterprise typically $40,000–$150,000+/yr) | No self-serve free tier or trial (sales-guided demo only) | ~$3B acquisition valuation (~$200M ARR) |
+| [Drata](https://drata.com) | Continuous security and compliance automation platform offering real-time control monitoring, automated audit evidence collection, and auditor collaboration portals. | Starts ~$7,500–$10,000/yr (Foundation, <50 employees, 1 framework) | No self-serve free tier or trial (sales-guided demo/POC only) | $2B valuation ($100M+ ARR) |
+| [Sumo Logic](https://sumologic.com) | Cloud-native log management, Cloud SIEM, and continuous intelligence platform offering PCI-DSS/HIPAA compliance reporting and tamper-proof audit log archiving. | Credit Flex / Essentials (custom quote; billed on storage & search scan volume) | Free tier: 1 GB/day logs, 3,000 DPM metrics, 1.5 GB/day traces, 7-day retention, up to 3 users (+ 30-day full trial) | $1.7B acquisition valuation (~$300.7M revenue) |
+| [Secureframe](https://secureframe.com) | End-to-end security, privacy, and AI compliance automation platform simplifying SOC 2, ISO 27001, FedRAMP, and NIST audits. | Starts at $7,500/yr (Fundamentals, 1 framework; median ~$20,000/yr) | No self-serve free tier or trial (sales-guided demo only) | ~$79M VC funding (private) |
